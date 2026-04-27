@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JLS Cars Repair Ltd | Expert Garage Services Liverpool</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset & Variables */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #0056b3; /* Professional Blue */
+            --dark: #1a1a1a;
+            --light: #f4f4f4;
+            --accent: #ffcc00;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+
+        /* Header & Navigation */
+        header {
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent);
+            text-transform: uppercase;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--accent); }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1486006396113-ad7302ff67f7?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 4rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; max-width: 600px; }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover { transform: scale(1.05); background: #004494; }
+
+        /* Services Section */
+        .services { padding: 80px 5%; background: white; }
+        .section-title { text-align: center; margin-bottom: 50px; font-family: 'Oswald', sans-serif; font-size: 2.5rem; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            padding: 30px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: center;
+            transition: box-shadow 0.3s;
+        }
+
+        .service-card:hover { box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .service-card h3 { margin-bottom: 15px; color: var(--primary); }
+
+        /* Contact Section */
+        .contact { padding: 80px 5%; background: var(--dark); color: white; }
+        .info-box { max-width: 800px; margin: 0 auto; text-align: center; }
+        .address-text { font-size: 1.2rem; margin: 20px 0; color: #ccc; }
+
+        footer {
+            background: #111;
+            color: #777;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">JLS CARS REPAIR</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>RELIABLE CAR CARE</h1>
+        <p>Your local Liverpool experts for MOT, servicing, and comprehensive mechanical repairs. Keeping you on the road safely.</p>
+        <a href="#contact" class="btn">Book a Repair</a>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="section-title">Our Expertise</h2>
+        <div class="grid">
+            <div class="service-card">
+                <h3>Full Diagnostics</h3>
+                <p>Advanced engine scanning and electrical fault finding using the latest technology.</p>
+            </div>
+            <div class="service-card">
+                <h3>Mechanical Repairs</h3>
+                <p>From brake pads to full engine rebuilds, our team handles it all with precision.</p>
+            </div>
+            <div class="service-card">
+                <h3>MOT & Servicing</h3>
+                <p>Comprehensive checks to ensure your vehicle meets UK safety and environmental standards.</p>
+            </div>
+            <div class="service-card">
+                <h3>Tyres & Alignment</h3>
+                <p>New tyre fitting and wheel alignment to improve your vehicle's handling and fuel efficiency.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="info-box">
+            <h2 class="section-title" style="color: white;">Visit Our Garage</h2>
+            <p class="address-text">
+                <strong>JLS CARS REPAIR LTD</strong><br>
+                Unit E2, Marvin Street<br>
+                Liverpool, L6 1NF<br>
+                United Kingdom
+            </p>
+            <p>Monday - Friday: 08:30 - 17:30<br>Saturday: 09:00 - 13:00</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 JLS CARS REPAIR LTD. Registered in England & Wales.
+    </footer>
+
+</body>
+</html>
